@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_output_to_multiple_datasets",
+  "source_file": "sasfiles/writingToMultipleDataset.sas",
+  "source_blob_sha": "b46a380d0a2da61ed45c04476e0b5c3f8f055074",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "OUTPUT to two datasets and KEEP= dataset options; sasbatch.car is an inline stand-in created in autoexec.sas. script.sas is a byte-identical copy of the source."
+}

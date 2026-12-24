@@ -1,0 +1,96 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the scripts refer to a library named sasbatch */
+4          libname sasbatch ".";
+NOTE: Libref SASBATCH was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_7446dea95ef84186ab2459f1dc3d8f5a
+5          /* small stand-in for sasbatch.car, which is not in the repository */
+6          data sasbatch.car;
+7          input make $ mpg rep78 weight foreign;
+8          datalines;
+17         ;
+18         run;
+
+NOTE: The data set SASBATCH.CAR has 8 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         /*Copy dataset from work.cardata to test.cardata*/
+21
+22         data sasbatch.cardata;
+23         set sasbatch.car;
+24         run;
+
+NOTE: There were 8 observations read from the data set SASBATCH.CAR.
+NOTE: The data set SASBATCH.CARDATA has 8 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+25
+26         proc means data=sasbatch.cardata maxdec=2;
+27         run;
+NOTE: There were 8 observations read from the data set SASBATCH.CARDATA.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29
+30
+31
+32
+33         /*bY SEPCIFIC VARIABLES*/
+34
+35         proc means data=sasbatch.cardata maxdec=2;
+36         var mpg  rep78;
+37         run;
+NOTE: There were 8 observations read from the data set SASBATCH.CARDATA.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         /*Stating specific stats output*/
+40
+41         proc means data=sasbatch.cardata N mean StdDev	;
+42         run;
+NOTE: There were 8 observations read from the data set SASBATCH.CARDATA.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44
+45         /*Grouping by variable : First sort the dataset
+46         and store in the out dataset so as to preserve the previous dataset */
+47
+48         proc sort data=sasbatch.cardata out=sasbatch.xyz;
+49         by mpg;
+50         run;
+NOTE: There were 8 observations read from the data set SASBATCH.CARDATA.
+NOTE: The data set SASBATCH.XYZ has 8 observations and 5 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+51
+52         proc means data=sasbatch.xyz;
+53         by mpg;
+54         run;
+NOTE: There were 8 observations read from the data set SASBATCH.XYZ.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

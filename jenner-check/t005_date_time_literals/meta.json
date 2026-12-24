@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_date_time_literals",
+  "source_file": "sasfiles/literals.sas",
+  "source_blob_sha": "774ea1929dc02aec29ce2b74d298bef2d6d5e28a",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "date, time and datetime literals, PROC CONTENTS. script.sas is a byte-identical copy of the source."
+}

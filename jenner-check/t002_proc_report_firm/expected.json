@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-24T15:18:33.270266Z",
+  "_captured_run_id": "r_bd1b4ef99ede4e72a8a4ef778f4fe7fe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set SASBATCH.FIRM has 13 observations and 6 variables.",
+    "NOTE: There were 13 observations read from the data set SASBATCH.FIRM.",
+    "NOTE: There were 13 observations read from the data set SASBATCH.FIRM.",
+    "NOTE: There were 13 observations read from the data set SASBATCH.FIRM."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

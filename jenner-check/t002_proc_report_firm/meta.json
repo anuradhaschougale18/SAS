@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_report_firm",
+  "source_file": "sasfiles/summaryreport.sas",
+  "source_blob_sha": "870edde059909cef81615c46573950774e3535fa",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "PROC REPORT variants (COLUMN, GROUP, ACROSS) on the inline firm table. script.sas is a byte-identical copy of the source."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-24T15:18:38.414646Z",
+  "_captured_run_id": "r_6823bf5ef83f4f4fab4455596c89ed71",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set SASBATCH.LITERALS has 1 observations and 2 variables.",
+    "NOTE: The data set SASBATCH.LITERALS has 1 observations and 1 variables.",
+    "NOTE: The data set SASBATCH.LITERALS has 1 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

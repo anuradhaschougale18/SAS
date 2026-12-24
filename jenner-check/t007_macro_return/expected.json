@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-24T15:18:39.875292Z",
+  "_captured_run_id": "r_6949ac1bef914a69a984ae13c2acc0f5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ABC has 1 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
