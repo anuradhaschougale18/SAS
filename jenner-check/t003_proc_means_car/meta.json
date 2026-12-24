@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_means_car",
+  "source_file": "sasfiles/Procmeans.sas",
+  "source_blob_sha": "56ad6bee3a926db06bbb91a29c59e8a9ddafe4f8",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "PROC MEANS variants on sasbatch.car; the car table (not in the repo) is a small inline stand-in created in autoexec.sas. script.sas is a byte-identical copy of the source."
+}

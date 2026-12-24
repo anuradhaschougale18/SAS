@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_macro_return",
+  "source_file": "sasfiles/returnstatement.sas",
+  "source_blob_sha": "4fdca70463b4dfe71ecd1c66e80645a451a69eb8",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "%RETURN inside a macro, called with 0 and 1. script.sas is a byte-identical copy of the source."
+}

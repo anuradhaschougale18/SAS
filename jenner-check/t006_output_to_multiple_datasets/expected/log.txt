@@ -1,0 +1,64 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the scripts refer to a library named sasbatch */
+4          libname sasbatch ".";
+NOTE: Libref SASBATCH was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_df592f289db242bc9906a0749639d9e7
+5          /* small stand-in for sasbatch.car, which is not in the repository */
+6          data sasbatch.car;
+7          input make $ mpg rep78 weight foreign;
+8          datalines;
+17         ;
+18         run;
+
+NOTE: The data set SASBATCH.CAR has 8 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         data employee;
+21         input eid name$ gender$ sal;
+22         datalines;
+30         ;
+31         run;
+
+NOTE: The data set WORK.EMPLOYEE has 7 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         data maleemp  femaleemp;
+34         set employee;
+35         IF gender="Male" THEN OUTPUT maleemp;
+36         IF gender="Female" THEN OUTPUT femaleemp;
+37         run;
+
+NOTE: There were 7 observations read from the data set WORK.EMPLOYEE.
+NOTE: The data set WORK.MALEEMP has 4 observations and 4 variables.
+NOTE: The data set WORK.FEMALEEMP has 3 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+38
+39         /*Writing to multiple dataset*/
+40
+41         data A(keep=make mpg) B(keep=weight foreign) ;
+42         set sasbatch.car;
+43         run;
+
+NOTE: There were 8 observations read from the data set SASBATCH.CAR.
+NOTE: The data set WORK.A has 8 observations and 2 variables.
+NOTE: The data set WORK.B has 8 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

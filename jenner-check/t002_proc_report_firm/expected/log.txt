@@ -1,0 +1,222 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the scripts refer to a library named sasbatch */
+4          libname sasbatch ".";
+NOTE: Libref SASBATCH was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_bd1b4ef99ede4e72a8a4ef778f4fe7fe
+5
+6          /*
+7          D-Developer , AD-Assistant Developer
+8          ntask: Number of Task Assigned.
+9          ctask: Number of Task Completed.
+10         */
+11
+12         data sasbatch.firm;
+13         input name$  post$  region$ ntask ctask gender$;
+14         datalines;
+28         ;
+29         run;
+
+NOTE: The data set SASBATCH.FIRM has 13 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31
+32
+33         PROC PRINT data=sasbatch.firm;
+34         run;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36
+37         /*
+38            REPORT PROCEDURE
+39            PROC REPORT DATA=libname.datasetname;
+40            COLUMN variable list;
+41            DEFINE variable/Option;
+42            run;
+43
+44            option: GROUP,ACROSS,ORDER
+45         */
+46
+47         /*DEFAULT ALL COLUMNS*/
+48
+49         PROC REPORT DATA=sasbatch.firm;
+50         RUN;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52
+53
+54
+55         /*SPCIFIC COLUMNS*/
+56
+57         PROC REPORT DATA=sasbatch.firm;
+58         COLUMN name region ntask;
+59         run;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         /*Only string*/
+62
+63         PROC REPORT DATA=sasbatch.firm;
+64         COLUMN name region gender post;
+65         run;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+66
+67         /*Only Numeric*/
+68         PROC REPORT DATA=sasbatch.firm;
+69         COLUMN  ntask ctask;
+70         run;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72
+73         /*GROUP OPTION*/
+74
+75         PROC REPORT DATA=sasbatch.firm;
+76         DEFINE region/GROUP;
+77         run;
+NOTE: Groups are not created because the usage of name is DISPLAY. To avoid this note, change all GROUP variables to ORDER variables.
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79         PROC REPORT DATA=sasbatch.firm;
+80         COLUMN region name post ntask ctask gender;
+81         DEFINE region/GROUP;
+82         run;
+NOTE: Groups are not created because the usage of name is DISPLAY. To avoid this note, change all GROUP variables to ORDER variables.
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83
+84         PROC REPORT DATA=sasbatch.firm;
+85         COLUMN  post region name ntask ctask gender;
+86         DEFINE post/GROUP;
+87         run;
+NOTE: Groups are not created because the usage of region is DISPLAY. To avoid this note, change all GROUP variables to ORDER variables.
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+88
+89         PROC REPORT DATA=sasbatch.firm;
+90         COLUMN   region post name ntask ctask gender;
+91         DEFINE region/GROUP;
+92         DEFINE post/GROUP;
+93         run;
+NOTE: Groups are not created because the usage of name is DISPLAY. To avoid this note, change all GROUP variables to ORDER variables.
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94
+95         PROC REPORT DATA=sasbatch.firm;
+96         COLUMN   region post gender name ntask ctask ;
+97         DEFINE region/GROUP;
+98         DEFINE post/GROUP;
+99         DEFINE gender/GROUP;
+100        run;
+NOTE: Groups are not created because the usage of name is DISPLAY. To avoid this note, change all GROUP variables to ORDER variables.
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        /*
+103                             POST
+104                      AD               D
+105        region
+106        East
+107        West
+108
+109        */
+110
+111        PROC REPORT DATA=sasbatch.firm;
+112        COLUMN region post;
+113        DEFINE region/GROUP;
+114        DEFINE post/ACROSS;
+115        RUN;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116
+117        /*
+118                                   POST
+119                         AD                      D
+120                 ntask        ctask       ntask       ctask
+121        region
+122        East
+123        West
+124
+125
+126        */
+127
+128        PROC REPORT DATA=sasbatch.firm;
+129        COLUMN region post,(ntask ctask);
+130        DEFINE region/GROUP;
+131        DEFINE post/ACROSS;
+132        RUN;
+
+NOTE: There were 13 observations read from the data set SASBATCH.FIRM.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+133
+134
+135

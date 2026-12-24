@@ -1,0 +1,175 @@
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     1
+
+                             Obs    name        post    region    ntask    ctask    gender
+
+                               1    Harry        D       WEST       10        6     Male
+                               2    Mac          AD      EAST        5        2     Male
+                               3    Rohit        D       EAST       12        7     Male
+                               4    Shree        D       EAST       15       11     Male
+                               5    Ramesh       AD      WEST       10        7     Male
+                               6    POOJA        AD      EAST       14       10     Female
+                               7    KIRAN        AD      WEST       15        8     Male
+                               8    Minal        D       EAST       12        5     Female
+                               9    Tejal        AD      WEST       10        4     Female
+                              10    Kartiken     AD      WEST        7        4     Male
+                              11    Mayuri       AD      WEST       14        8     Female
+                              12    Mahesh       D       EAST       10        8     Male
+                              13    Shrikant     AD      EAST       12        6     Male
+
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     2
+
+                              name      post      region        ntask      ctask  gender
+                              Harry     D         WEST             10          6  Male    
+                              Mac       AD        EAST              5          2  Male    
+                              Rohit     D         EAST             12          7  Male    
+                              Shree     D         EAST             15         11  Male    
+                              Ramesh    AD        WEST             10          7  Male    
+                              POOJA     AD        EAST             14         10  Female  
+                              KIRAN     AD        WEST             15          8  Male    
+                              Minal     D         EAST             12          5  Female  
+                              Tejal     AD        WEST             10          4  Female  
+                              Kartiken  AD        WEST              7          4  Male    
+                              Mayuri    AD        WEST             14          8  Female  
+                              Mahesh    D         EAST             10          8  Male    
+                              Shrikant  AD        EAST             12          6  Male
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     3
+
+                                             name      region        ntask
+                                             Harry     WEST             10
+                                             Mac       EAST              5
+                                             Rohit     EAST             12
+                                             Shree     EAST             15
+                                             Ramesh    WEST             10
+                                             POOJA     EAST             14
+                                             KIRAN     WEST             15
+                                             Minal     EAST             12
+                                             Tejal     WEST             10
+                                             Kartiken  WEST              7
+                                             Mayuri    WEST             14
+                                             Mahesh    EAST             10
+                                             Shrikant  EAST             12
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     4
+
+                                         name      region    gender    post
+                                         Harry     WEST      Male      D       
+                                         Mac       EAST      Male      AD      
+                                         Rohit     EAST      Male      D       
+                                         Shree     EAST      Male      D       
+                                         Ramesh    WEST      Male      AD      
+                                         POOJA     EAST      Female    AD      
+                                         KIRAN     WEST      Male      AD      
+                                         Minal     EAST      Female    D       
+                                         Tejal     WEST      Female    AD      
+                                         Kartiken  WEST      Male      AD      
+                                         Mayuri    WEST      Female    AD      
+                                         Mahesh    EAST      Male      D       
+                                         Shrikant  EAST      Male      AD
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     5
+
+                                                      ntask      ctask
+                                                        146         86
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     6
+
+                              name      post      region        ntask      ctask  gender
+                              Mac       AD        EAST              5          2  Male    
+                              Rohit     D                          12          7  Male    
+                              Shree     D                          15         11  Male    
+                              POOJA     AD                         14         10  Female  
+                              Minal     D                          12          5  Female  
+                              Mahesh    D                          10          8  Male    
+                              Shrikant  AD                         12          6  Male    
+                              Harry     D         WEST             10          6  Male    
+                              Ramesh    AD                         10          7  Male    
+                              KIRAN     AD                         15          8  Male    
+                              Tejal     AD                         10          4  Female  
+                              Kartiken  AD                          7          4  Male    
+                              Mayuri    AD                         14          8  Female
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     7
+
+                              region    name      post          ntask      ctask  gender
+                              EAST      Mac       AD                5          2  Male    
+                                        Rohit     D                12          7  Male    
+                                        Shree     D                15         11  Male    
+                                        POOJA     AD               14         10  Female  
+                                        Minal     D                12          5  Female  
+                                        Mahesh    D                10          8  Male    
+                                        Shrikant  AD               12          6  Male    
+                              WEST      Harry     D                10          6  Male    
+                                        Ramesh    AD               10          7  Male    
+                                        KIRAN     AD               15          8  Male    
+                                        Tejal     AD               10          4  Female  
+                                        Kartiken  AD                7          4  Male    
+                                        Mayuri    AD               14          8  Female
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     8
+
+                              post      region    name          ntask      ctask  gender
+                              AD        EAST      Mac               5          2  Male    
+                                        WEST      Ramesh           10          7  Male    
+                                        EAST      POOJA            14         10  Female  
+                                        WEST      KIRAN            15          8  Male    
+                                        WEST      Tejal            10          4  Female  
+                                        WEST      Kartiken          7          4  Male    
+                                        WEST      Mayuri           14          8  Female  
+                                        EAST      Shrikant         12          6  Male    
+                              D         WEST      Harry            10          6  Male    
+                                        EAST      Rohit            12          7  Male    
+                                        EAST      Shree            15         11  Male    
+                                        EAST      Minal            12          5  Female  
+                                        EAST      Mahesh           10          8  Male
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026     9
+
+                              region    post      name          ntask      ctask  gender
+                              EAST      AD        Mac               5          2  Male    
+                                                  POOJA            14         10  Female  
+                                                  Shrikant         12          6  Male    
+                                        D         Rohit            12          7  Male    
+                                                  Shree            15         11  Male    
+                                                  Minal            12          5  Female  
+                                                  Mahesh           10          8  Male    
+                              WEST      AD        Ramesh           10          7  Male    
+                                                  KIRAN            15          8  Male    
+                                                  Tejal            10          4  Female  
+                                                  Kartiken          7          4  Male    
+                                                  Mayuri           14          8  Female  
+                                        D         Harry            10          6  Male
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026    10
+
+                              region    post      gender    name          ntask      ctask
+                              EAST      AD        Female    POOJA            14         10
+                                                  Male      Mac               5          2
+                                                            Shrikant         12          6
+                                        D         Female    Minal            12          5
+                                                  Male      Rohit            12          7
+                                                            Shree            15         11
+                                                            Mahesh           10          8
+                              WEST      AD        Female    Tejal            10          4
+                                                            Mayuri           14          8
+                                                  Male      Ramesh           10          7
+                                                            KIRAN            15          8
+                                                            Kartiken          7          4
+                                        D         Male      Harry            10          6
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026    11
+
+                                                               post
+                                                          AD          D
+                                             region            N          N
+                                             EAST              3          4
+                                             WEST              5          1
+
+                                                   The Jenner System             15:18 Thursday, December 24, 2026    12
+
+                                                               post
+                                                     AD                    D
+                                  region        ntask      ctask      ntask      ctask
+                                  EAST             31         18         49         31
+                                  WEST             56         31         10          6

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_arithmetic_operators",
+  "source_file": "sasfiles/arithop.sas",
+  "source_blob_sha": "9430c0e529541809d41d5dd9aaa1174fa3b1e286",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "DATA step arithmetic operators and MOD on 5 inline rows, then PROC PRINT. script.sas is a byte-identical copy of the source."
+}

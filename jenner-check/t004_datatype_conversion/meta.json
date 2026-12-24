@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_datatype_conversion",
+  "source_file": "sasfiles/datatypeconversion.sas",
+  "source_blob_sha": "06d0f66add224db04d008909f7bc951e40ffb6e5",
+  "source_commit": "02b2b82d296565ffaa888f497a04546d127a10cc",
+  "notes": "INPUT() conversion of character dates/numbers, PROC CONTENTS. script.sas is a byte-identical copy of the source."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-24T15:18:31.378959Z",
+  "_captured_run_id": "r_5b4c6327e38449dfb6d8390c7c113949",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set SASBATCH.ARITH has 5 observations and 8 variables.",
+    "NOTE: There were 5 observations read from the data set SASBATCH.ARITH."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
